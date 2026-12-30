@@ -1,0 +1,4 @@
+# One relative path per line (files or folders served to the browser)
+# Do not include src/, node_modules/, _site/, or config files
+index.html
+dist
